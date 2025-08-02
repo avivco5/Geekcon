@@ -2,21 +2,18 @@ from detection.face_detection import detect_faces
 from detection.hand_gesture import detect_hand_gesture
 from control.task_dispatcher import process_events
 from utils.logger import log_event
-from utils.camera_utils import get_camera_frame
+from utils.video_source import get_video_frame  # <-- כאן השינוי (camera_utils מוחלף)
 
 import cv2
 
 def main():
     log_event("System started.")
 
-    cap = cv2.VideoCapture(0)
+    # בחר מקור וידאו: "usb" או "udp"
+    video_source = "udp"  # לדיבוג שים "usb"
+    frame_generator = get_video_frame(source=video_source)
 
-    if not cap.isOpened():
-        log_event("❌ Camera not found!")
-        return
-
-    while True:
-        frame = get_camera_frame(cap)
+    for frame in frame_generator:
         if frame is None:
             continue
 
@@ -36,7 +33,6 @@ def main():
         if cv2.waitKey(5) & 0xFF == 27:
             break
 
-    cap.release()
     cv2.destroyAllWindows()
 
 if __name__ == "__main__":

@@ -250,3 +250,30 @@
 [2025-08-02 14:01:07] MOCK: Simulating servo action for pepper (servo.mid)
 [2025-08-02 14:01:09] Detected dirty face — sending napkin
 [2025-08-02 14:01:09] MOCK: Simulating servo action for napkin (servo.mid)
+[2025-08-02 14:41:30] System started.
+[2025-08-02 14:41:31] Detected dirty face — sending napkin
+[2025-08-02 14:41:31] MOCK: Simulating servo action for napkin (servo.mid)
+[2025-08-02 14:41:33] Detected dirty face — sending napkin
+[2025-08-02 14:41:33] MOCK: Simulating servo action for napkin (servo.mid)
+[2025-08-02 14:41:34] Detected dirty face — sending napkin
+[2025-08-02 14:41:34] MOCK: Simulating servo action for napkin (servo.mid)
+[2025-08-02 14:41:35] Detected dirty face — sending napkin
+[2025-08-02 14:41:35] MOCK: Simulating servo action for napkin (servo.mid)
+[2025-08-02 14:41:38] Detected hand gesture — sending pepper
+[2025-08-02 14:41:38] MOCK: Simulating servo action for pepper (servo.mid)
+[2025-08-02 14:41:39] Detected hand gesture — sending salt
+[2025-08-02 14:41:39] MOCK: Simulating servo action for salt (servo.max)
+[2025-08-02 14:41:41] Detected hand gesture — sending salt
+[2025-08-02 14:41:41] MOCK: Simulating servo action for salt (servo.max)
+[2025-08-02 14:41:42] Detected hand gesture — sending salt
+[2025-08-02 14:41:42] MOCK: Simulating servo action for salt (servo.max)
+[2025-08-02 14:41:44] Detected hand gesture — sending pepper
+[2025-08-02 14:41:44] MOCK: Simulating servo action for pepper (servo.mid)
+[2025-08-02 14:41:45] Detected hand gesture — sending pepper
+[2025-08-02 14:41:45] MOCK: Simulating servo action for pepper (servo.mid)
+[2025-08-02 14:41:46] Detected hand gesture — sending pepper
+[2025-08-02 14:41:46] MOCK: Simulating servo action for pepper (servo.mid)
+[2025-08-02 14:41:49] Detected hand gesture — sending napkin
+[2025-08-02 14:41:49] MOCK: Simulating servo action for napkin (servo.mid)
+[2025-08-02 14:41:50] Detected hand gesture — sending napkin
+[2025-08-02 14:41:50] MOCK: Simulating servo action for napkin (servo.mid)

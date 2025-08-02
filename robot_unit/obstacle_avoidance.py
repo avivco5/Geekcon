@@ -1,0 +1,1 @@
+# Handles obstacle avoidance and edge detection
