@@ -3,7 +3,6 @@ from pc_server.utils.video_source import get_video_frame
 from pc_server.vision_processor import process_frame
 from pc_server.control_center import handle_events
 
-
 import cv2
 
 def main():

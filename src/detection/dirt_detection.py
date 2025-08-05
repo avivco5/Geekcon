@@ -1,1 +1,0 @@
-# Dirt Detection Logic Here
