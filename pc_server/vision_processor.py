@@ -1,7 +1,7 @@
 import cv2
 from pc_server.detection.hand_gesture import detect_hand_gesture
 from pc_server.utils.video_source import get_video_frame  # מושך את הפריים מה-UDP
-
+video_gen = get_video_frame(source="udp")  # ← הכרחי
 def process_frame(frame):
     faces = []  # מבטל את זיהוי הפנים
 
@@ -16,7 +16,8 @@ def process_frame(frame):
 
 def generate_frames():
     while True:
-        frame = get_video_frame()  # קבלת פריים מהזרם UDP
+        #frame = next(video_gen)   # קבלת פריים מהזרם UDP
+        frame = get_video_frame()
         if frame is None:
             continue
 

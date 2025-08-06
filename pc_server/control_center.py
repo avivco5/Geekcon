@@ -16,6 +16,13 @@ ORDERS_FILE = 'pc_server/logs/orders_queue.json'
 # ---------------------- TCP Stream from main.py (Processed Frames) ----------------------
 TCP_IP = '127.0.0.1'
 TCP_PORT = 9000
+# ---- שידור זווית לסימולטור ----
+SIM_IP = '127.0.0.1'
+SIM_PORT = 6000
+sim_udp_sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+
+current_angle_error = 0  # גלובלי
+current_target_position = None
 
 def receive_processed_frames():
     placeholder_frame = np.zeros((480, 640, 3), dtype=np.uint8)
@@ -154,21 +161,26 @@ def manage_orders():
 
 @app.route('/send_to_client', methods=['POST'])
 def send_to_client():
-    client_x = request.json.get('x')  # ערכים בין 0-1 (יחסי לשולחן)
+    global current_angle_error, current_target_position
+
+    client_x = request.json.get('x')
     client_y = request.json.get('y')
 
-    robot_pos = get_robot_position()
-    if robot_pos[0] is None or robot_pos[1] is None:
+    robot_data, _ = get_robot_position()
+    if robot_data["x"] is None or robot_data["y"] is None:
         return jsonify({"status": "error", "message": "Robot position not found"}), 400
 
-    dx = client_x - robot_pos["x"]
-    dy = client_y - robot_pos["y"]
+    dx = client_x - robot_data["x"]
+    dy = client_y - robot_data["y"]
     target_angle = np.degrees(np.arctan2(dy, dx))
-    robot_angle = robot_pos["angle"]
+    robot_angle = robot_data["angle"]
 
     angle_diff = (target_angle - robot_angle + 360) % 360
     if angle_diff > 180:
         angle_diff -= 360
+
+    current_angle_error = angle_diff
+    current_target_position = {"x": client_x, "y": client_y}
 
     target_position = {
         "x": client_x,
@@ -178,8 +190,28 @@ def send_to_client():
 
     log_event(f"Sending robot to client at ({client_x:.2f}, {client_y:.2f}) | Angle Diff: {angle_diff:.1f}")
     send_robot_command("navigate", target_position)
+    # שליחת זווית ל־UDP סימולטור
+    angle_packet = {
+        "action": "navigate",
+        "target": target_position
+    }
+    sim_udp_sock.sendto(json.dumps(angle_packet).encode('utf-8'), (SIM_IP, SIM_PORT))
 
     return jsonify({"status": "success"})
+
+@app.route('/robot_state')
+def robot_state():
+    robot_data, _ = get_robot_position()
+    if robot_data["x"] is None:
+        return jsonify({"status": "no robot"})
+
+    return jsonify({
+        "x": robot_data["x"],
+        "y": robot_data["y"],
+        "angle": robot_data["angle"],
+        "angle_diff": current_angle_error,
+        "target": current_target_position
+    })
 
 @app.route('/live_path_feed')
 def live_path_feed():
@@ -195,6 +227,10 @@ def set_target():
     from realtime_path_planner import set_target_point
     set_target_point(x, y)
     return jsonify({"status": "ok"})
+
+@app.route('/angle_error')
+def get_angle_error():
+    return jsonify({"angle_error": current_angle_error})
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=False, use_reloader=False)

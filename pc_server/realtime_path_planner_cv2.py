@@ -4,7 +4,7 @@ from overhead_camera import get_robot_position
 from dynamic_path_planner import plan_dynamic_path
 import json
 from ultralytics import YOLO
-target_point = (800, 300)
+target_point = (20, 20)
 # Load YOLOv8 model (אתה יכול להחליף לדגם מותאם אישית אם יש)
 yolo_model = YOLO('yolov8n.pt')  # או yolov8s.pt לדגם קטן יותר
 

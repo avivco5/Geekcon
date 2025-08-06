@@ -2,7 +2,7 @@ import cv2
 import socket
 import numpy as np
 
-def get_video_frame(source="usb", udp_port=5000):
+def get_video_frame(source="udp", udp_port=5000):
     if source == "usb":
         cap = cv2.VideoCapture(0)
         while True:

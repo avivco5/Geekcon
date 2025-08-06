@@ -2,6 +2,8 @@ import cv2
 import cv2.aruco as aruco
 import numpy as np
 import threading
+import socket
+import json
 
 # פתיחת מצלמת USB
 camera = cv2.VideoCapture(0)  # תשנה ל-0/1 לפי החיבור
@@ -25,6 +27,20 @@ camera_matrix = np.array([[800, 0, 320],
                           [0, 800, 240],
                           [0,   0,   1]], dtype=float)
 dist_coeffs = np.zeros((5, 1))  # ללא עיוות עדשה לצורך דוגמה
+
+# הגדרות שידור מיקום לסימולטור
+SIM_IP = '127.0.0.1'
+SIM_PORT = 7000
+sim_sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+
+def send_sim_position():
+    if last_robot_position["x"] is not None:
+        pos_data = {
+            "x": last_robot_position["x"],
+            "y": last_robot_position["y"],
+            "angle": last_robot_position["angle"]
+        }
+        sim_sock.sendto(json.dumps(pos_data).encode(), (SIM_IP, SIM_PORT))
 
 def detect_robot_aruco_pose(frame):
     global last_frame, last_robot_position
@@ -61,6 +77,7 @@ def detect_robot_aruco_pose(frame):
 
     # בכל מקרה נעדכן את הפריים האחרון (גם אם לא מצא ArUco)
     last_frame = frame.copy()
+    send_sim_position()
 
 def generate_overhead_frames():
     while True:
