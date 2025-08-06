@@ -15948,3 +15948,781 @@
 [2025-08-05 22:52:39] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
 [2025-08-05 22:52:39] Detected gesture — sending napkin
 [2025-08-05 22:52:39] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:13:41] System started.
+[2025-08-06 10:13:50] System started.
+[2025-08-06 10:16:13] System started.
+[2025-08-06 10:16:16] Detected gesture — sending salt
+[2025-08-06 10:16:16] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:42] Detected gesture — sending salt
+[2025-08-06 10:16:42] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:43] Detected gesture — sending salt
+[2025-08-06 10:16:43] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:44] Detected gesture — sending salt
+[2025-08-06 10:16:44] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:45] Detected gesture — sending salt
+[2025-08-06 10:16:45] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:45] Detected gesture — sending salt
+[2025-08-06 10:16:45] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:45] Detected gesture — sending salt
+[2025-08-06 10:16:45] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:45] Detected gesture — sending salt
+[2025-08-06 10:16:45] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:45] Detected gesture — sending salt
+[2025-08-06 10:16:45] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:45] Detected gesture — sending salt
+[2025-08-06 10:16:45] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:45] Detected gesture — sending salt
+[2025-08-06 10:16:45] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:47] Detected gesture — sending salt
+[2025-08-06 10:16:47] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:47] Detected gesture — sending salt
+[2025-08-06 10:16:47] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:16:59] Detected gesture — sending napkin
+[2025-08-06 10:16:59] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:00] Detected gesture — sending napkin
+[2025-08-06 10:17:00] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:01] Detected gesture — sending napkin
+[2025-08-06 10:17:01] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:02] Detected gesture — sending napkin
+[2025-08-06 10:17:02] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:02] Detected gesture — sending napkin
+[2025-08-06 10:17:02] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:02] Detected gesture — sending napkin
+[2025-08-06 10:17:02] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:03] Detected gesture — sending napkin
+[2025-08-06 10:17:03] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:04] Detected gesture — sending napkin
+[2025-08-06 10:17:04] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:05] Detected gesture — sending napkin
+[2025-08-06 10:17:05] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:06] Detected gesture — sending napkin
+[2025-08-06 10:17:06] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:07] Detected gesture — sending napkin
+[2025-08-06 10:17:07] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:08] Detected gesture — sending napkin
+[2025-08-06 10:17:08] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:08] Detected gesture — sending napkin
+[2025-08-06 10:17:08] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:08] Detected gesture — sending napkin
+[2025-08-06 10:17:08] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:08] Detected gesture — sending napkin
+[2025-08-06 10:17:08] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:08] Detected gesture — sending napkin
+[2025-08-06 10:17:08] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:08] Detected gesture — sending napkin
+[2025-08-06 10:17:08] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:09] Detected gesture — sending napkin
+[2025-08-06 10:17:09] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:10] Detected gesture — sending napkin
+[2025-08-06 10:17:10] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:11] Detected gesture — sending napkin
+[2025-08-06 10:17:11] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:12] Detected gesture — sending napkin
+[2025-08-06 10:17:12] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:13] Detected gesture — sending napkin
+[2025-08-06 10:17:13] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:14] Detected gesture — sending napkin
+[2025-08-06 10:17:14] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:15] Detected gesture — sending napkin
+[2025-08-06 10:17:15] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:16] Detected gesture — sending napkin
+[2025-08-06 10:17:16] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:17] Detected gesture — sending napkin
+[2025-08-06 10:17:17] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:18] Detected gesture — sending napkin
+[2025-08-06 10:17:18] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:19] Detected gesture — sending napkin
+[2025-08-06 10:17:19] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:20] Detected gesture — sending napkin
+[2025-08-06 10:17:20] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:21] Detected gesture — sending salt
+[2025-08-06 10:17:21] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:22] Detected gesture — sending napkin
+[2025-08-06 10:17:22] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:22] Detected gesture — sending napkin
+[2025-08-06 10:17:22] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:22] Detected gesture — sending napkin
+[2025-08-06 10:17:22] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:22] Detected gesture — sending napkin
+[2025-08-06 10:17:22] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:23] Detected gesture — sending napkin
+[2025-08-06 10:17:23] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:24] Detected gesture — sending napkin
+[2025-08-06 10:17:24] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:25] Detected gesture — sending napkin
+[2025-08-06 10:17:25] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:26] Detected gesture — sending napkin
+[2025-08-06 10:17:26] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:27] Detected gesture — sending napkin
+[2025-08-06 10:17:27] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:28] Detected gesture — sending napkin
+[2025-08-06 10:17:28] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:29] Detected gesture — sending napkin
+[2025-08-06 10:17:29] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:30] Detected gesture — sending napkin
+[2025-08-06 10:17:30] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:31] Detected gesture — sending napkin
+[2025-08-06 10:17:31] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:32] Detected gesture — sending napkin
+[2025-08-06 10:17:32] Sending to robot: {"action": "napkin", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:40] Detected gesture — sending salt
+[2025-08-06 10:17:40] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:40] Detected gesture — sending salt
+[2025-08-06 10:17:40] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:40] Detected gesture — sending salt
+[2025-08-06 10:17:40] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:40] Detected gesture — sending salt
+[2025-08-06 10:17:40] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:40] Detected gesture — sending salt
+[2025-08-06 10:17:40] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:17:51] Detected gesture — sending salt
+[2025-08-06 10:17:51] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:13] Detected gesture — sending salt
+[2025-08-06 10:18:13] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:13] Detected gesture — sending salt
+[2025-08-06 10:18:13] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:18:14] Detected gesture — sending salt
+[2025-08-06 10:18:14] Sending to robot: {"action": "salt", "target": {"x": 0.5, "y": 0.3}}
+[2025-08-06 10:43:00] System started.

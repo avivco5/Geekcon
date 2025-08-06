@@ -1,14 +1,17 @@
 import cv2
 import cv2.aruco as aruco
 import numpy as np
+import threading
 
 # פתיחת מצלמת USB
 camera = cv2.VideoCapture(0)  # תשנה ל-0/1 לפי החיבור
 
+last_frame = None
 last_robot_position = {"x": None, "y": None, "angle": None, "tvec": None, "rvec": None}
 
 def get_robot_position():
-    return last_robot_position  # מחזיר את המיקום והזוית האחרונים שזוהו
+    global last_robot_position, last_frame
+    return last_robot_position, last_frame
 
 # הגדרת ArUco Dictionary
 aruco_dict = aruco.getPredefinedDictionary(aruco.DICT_4X4_50)
@@ -24,6 +27,8 @@ camera_matrix = np.array([[800, 0, 320],
 dist_coeffs = np.zeros((5, 1))  # ללא עיוות עדשה לצורך דוגמה
 
 def detect_robot_aruco_pose(frame):
+    global last_frame, last_robot_position
+
     gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
     corners, ids, _ = aruco.detectMarkers(gray, aruco_dict, parameters=parameters)
 
@@ -47,34 +52,36 @@ def detect_robot_aruco_pose(frame):
             yaw_rad = np.arctan2(rotation_matrix[1, 0], rotation_matrix[0, 0])
             yaw_deg = np.degrees(yaw_rad)
 
-            return int(center[0]), int(center[1]), yaw_deg, tvecs[i][0], rvecs[i][0]
+            # עדכון מיקום אחרון
+            last_robot_position["x"] = center[0] / frame.shape[1]
+            last_robot_position["y"] = center[1] / frame.shape[0]
+            last_robot_position["angle"] = yaw_deg
+            last_robot_position["tvec"] = tvecs[i][0].tolist()
+            last_robot_position["rvec"] = rvecs[i][0].tolist()
 
-    return None, None, None, None, None
+    # בכל מקרה נעדכן את הפריים האחרון (גם אם לא מצא ArUco)
+    last_frame = frame.copy()
 
 def generate_overhead_frames():
-    global last_robot_position
-
     while True:
         success, frame = camera.read()
         if not success:
             continue
 
-        x, y, angle, tvec, rvec = detect_robot_aruco_pose(frame)
-        if x is not None and y is not None:
-            cv2.circle(frame, (x, y), 5, (0, 255, 0), -1)
-            cv2.putText(frame, f'Robot ({x},{y})', (x - 40, y - 20),
-                        cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 0), 1)
-            cv2.putText(frame, f'Yaw: {int(angle)} deg', (x - 40, y + 20),
-                        cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 0), 1)
-
-            # עדכון מיקום אחרון (נורמליזציה)
-            last_robot_position["x"] = x / frame.shape[1]
-            last_robot_position["y"] = y / frame.shape[0]
-            last_robot_position["angle"] = angle
-            last_robot_position["tvec"] = tvec.tolist()
-            last_robot_position["rvec"] = rvec.tolist()
+        detect_robot_aruco_pose(frame)
 
         ret, buffer = cv2.imencode('.jpg', frame)
         frame = buffer.tobytes()
         yield (b'--frame\r\n'
                b'Content-Type: image/jpeg\r\n\r\n' + frame + b'\r\n')
+
+
+def camera_loop():
+    while True:
+        success, frame = camera.read()
+        if not success:
+            continue
+        detect_robot_aruco_pose(frame)
+
+# Start camera loop in background
+threading.Thread(target=camera_loop, daemon=True).start()
