@@ -107,6 +107,19 @@ def save_orders(queue):
 
 orders_queue = load_orders()
 
+def generate_live_path_frames():
+    while True:
+        robot_data, frame = get_robot_position()
+        if frame is None:
+            continue
+
+        # כל הקוד של שרטוט המכשולים והמסלול כמו שיש לך
+        # בסוף:
+        ret, buffer = cv2.imencode('.jpg', frame)
+        frame_bytes = buffer.tobytes()
+        yield (b'--frame\r\n'
+               b'Content-Type: image/jpeg\r\n\r\n' + frame_bytes + b'\r\n')
+
 @app.route('/')
 def index():
     return render_template('index.html')
@@ -145,7 +158,7 @@ def send_to_client():
     client_y = request.json.get('y')
 
     robot_pos = get_robot_position()
-    if robot_pos["x"] is None or robot_pos["y"] is None:
+    if robot_pos[0] is None or robot_pos[1] is None:
         return jsonify({"status": "error", "message": "Robot position not found"}), 400
 
     dx = client_x - robot_pos["x"]
@@ -167,6 +180,21 @@ def send_to_client():
     send_robot_command("navigate", target_position)
 
     return jsonify({"status": "success"})
+
+@app.route('/live_path_feed')
+def live_path_feed():
+    from realtime_path_planner import generate_live_path_frames
+    return Response(generate_live_path_frames(),
+                    mimetype='multipart/x-mixed-replace; boundary=frame')
+
+@app.route('/set_target', methods=['POST'])
+def set_target():
+    data = request.json
+    x = data.get('x')
+    y = data.get('y')
+    from realtime_path_planner import set_target_point
+    set_target_point(x, y)
+    return jsonify({"status": "ok"})
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=False, use_reloader=False)
