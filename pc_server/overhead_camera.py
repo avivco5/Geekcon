@@ -11,8 +11,11 @@ def get_robot_position():
     return last_robot_position  # מחזיר את המיקום והזוית האחרונים שזוהו
 
 # הגדרת ArUco Dictionary
-aruco_dict = aruco.Dictionary_get(aruco.DICT_4X4_50)
-parameters = aruco.DetectorParameters_create()
+aruco_dict = aruco.getPredefinedDictionary(aruco.DICT_4X4_50)
+try:
+    parameters = aruco.DetectorParameters_create()  # Older versions
+except AttributeError:
+    parameters = aruco.DetectorParameters()         # Newer versions
 
 # Camera Calibration — placeholder values! יש להחליף בערכים אמיתיים
 camera_matrix = np.array([[800, 0, 320],
@@ -28,7 +31,11 @@ def detect_robot_aruco_pose(frame):
         rvecs, tvecs, _ = aruco.estimatePoseSingleMarkers(corners, 0.05, camera_matrix, dist_coeffs)
         for i in range(len(ids)):
             # נניח שזה הרובוט (או לבדוק לפי ID אם תרצה)
-            aruco.drawAxis(frame, camera_matrix, dist_coeffs, rvecs[i], tvecs[i], 0.03)
+            if hasattr(aruco, 'drawAxis'):
+                aruco.drawAxis(frame, camera_matrix, dist_coeffs, rvecs[i], tvecs[i], 0.03)
+            else:
+                cv2.drawFrameAxes(frame, camera_matrix, dist_coeffs, rvecs[i], tvecs[i], 0.03)
+
             aruco.drawDetectedMarkers(frame, corners)
 
             # חישוב מרכז
