@@ -10,7 +10,7 @@ screen = pygame.display.set_mode((800, 600))
 pygame.display.set_caption("Robot Simulator")
 clock = pygame.time.Clock()
 
-robot_pos = [400, 300]
+robot_pos = [20, 20]
 robot_angle = 0  # degrees
 
 # ---------------- קבלת מיקום וזווית מהרובוט (UDP מ־overhead_camera) ----------------

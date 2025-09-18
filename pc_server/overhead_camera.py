@@ -29,7 +29,7 @@ camera_matrix = np.array([[800, 0, 320],
 dist_coeffs = np.zeros((5, 1))  # ללא עיוות עדשה לצורך דוגמה
 
 # הגדרות שידור מיקום לסימולטור
-SIM_IP = '127.0.0.1'
+SIM_IP = '172.24.73.24'
 SIM_PORT = 7000
 sim_sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 

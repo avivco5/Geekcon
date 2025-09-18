@@ -2,7 +2,7 @@ import socket
 import cv2
 import numpy as np
 from flask import Flask, render_template, Response, jsonify, request
-from pc_server.vision_processor import generate_frames as gesture_frames
+from pc_server.vision_processor2 import generate_frames as gesture_frames
 from pc_server.overhead_camera import generate_overhead_frames, get_robot_position
 from pc_server.utils.logger import log_event
 from pc_server.robot_commander import send_robot_command
@@ -14,10 +14,11 @@ app = Flask(__name__)
 ORDERS_FILE = 'pc_server/logs/orders_queue.json'
 
 # ---------------------- TCP Stream from main.py (Processed Frames) ----------------------
-TCP_IP = '127.0.0.1'
+#TCP_IP = '127.0.0.1'
+TCP_IP = '172.24.73.24'
 TCP_PORT = 9000
 # ---- שידור זווית לסימולטור ----
-SIM_IP = '127.0.0.1'
+SIM_IP = '172.24.73.3'
 SIM_PORT = 6000
 sim_udp_sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 

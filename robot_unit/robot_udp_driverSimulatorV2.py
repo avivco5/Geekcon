@@ -100,7 +100,7 @@ while running:
 
     # הדפסה לבדיקה (תוכל להסיר אחר כך)
     print(f"→ angle_diff: {angle_diff:.2f}")
-    print("📥 Received command:", cmd)
+
 
     # סיבוב ותנועה
     k = 0.1
