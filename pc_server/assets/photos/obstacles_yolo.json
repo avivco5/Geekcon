@@ -4,8 +4,8 @@
             "class_id": 67,
             "class_name": "cell phone",
             "confidence": 0.519,
-            "x": 0.6724,
-            "y": 0.6342,
+            "x": 0.1724,
+            "y": 0.1342,
             "width": 0.0469,
             "height": 0.1495,
             "source": "yolo"
@@ -14,8 +14,8 @@
             "class_id": -1,
             "class_name": "yellow_object",
             "confidence": 1.0,
-            "x": 0.5948,
-            "y": 0.5194,
+            "x": 0.1948,
+            "y": 0.1194,
             "width": 0.0339,
             "height": 0.0828,
             "source": "color_mask"
@@ -24,8 +24,8 @@
             "class_id": -1,
             "class_name": "yellow_object",
             "confidence": 1.0,
-            "x": 0.2271,
-            "y": 0.4192,
+            "x": 0.1271,
+            "y": 0.1192,
             "width": 0.0479,
             "height": 0.0908,
             "source": "color_mask"

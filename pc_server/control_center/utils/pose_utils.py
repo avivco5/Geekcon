@@ -1,1 +1,0 @@
-# Functions for position calculation

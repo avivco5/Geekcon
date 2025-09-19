@@ -16729,3 +16729,5 @@
 [2025-08-06 16:11:31] System started.
 [2025-08-07 10:40:28] Sending robot to client at (0.54, 0.30) | Angle Diff: 159.5
 [2025-08-07 10:40:28] Sending to robot: {"action": "navigate", "target": {"x": 0.5366373062133789, "y": 0.2950520833333333, "angle_diff": 159.4745104687006}}
+[2025-09-19 14:27:00] Sending robot to client at (0.17, 0.19) | Angle Diff: 89.3
+[2025-09-19 14:27:00] Sending to robot: {"action": "navigate", "target": {"x": 0.17109375, "y": 0.18951822916666666, "angle_diff": 89.25884460826109}}
