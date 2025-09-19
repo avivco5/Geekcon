@@ -11,7 +11,7 @@ import os
 
 app = Flask(__name__)
 
-ORDERS_FILE = 'pc_server/logs/orders_queue.json'
+ORDERS_FILE = r'C:\Users\Aviv\PycharmProjects\Geekcon\YOLOe\captures\bottle_first_f1_20250919-133438.json'
 
 # ---------------------- TCP Stream from main.py (Processed Frames) ----------------------
 #TCP_IP = '127.0.0.1'
